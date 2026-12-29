@@ -1,3 +1,13 @@
+# UnityHuntingGame
+
+A 3D sniping game made in Unity (2017.3.1f1) for an Artificial Intelligence for Games course. Animals are driven by steering behaviours and a finite state machine.
+
+The project scenes are `MainMenu`, `MainLevel` and `GameOver` in `Assets/Scenes/`; the game code is in `Assets/Scripts/`. Open the folder with Unity to run it (not verified on a fresh clone; the repository uses Git LFS). Not maintained.
+
+External assets are listed in `CREDITS.txt`; they keep their own terms, and no license is granted for this repository.
+
+The original design report follows.
+
 **Game Report**
 
 Artificial Intelligence for Games
