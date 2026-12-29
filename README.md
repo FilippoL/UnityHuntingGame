@@ -1,3 +1,18 @@
+# UnityHuntingGame
+
+A 3D sniping game made in Unity (2017.3.1f1) for an Artificial Intelligence for Games course. You shoot animals from a fixed spot through a sniper scope; the animals are driven by steering behaviours and a finite state machine. An old project from 2018, not maintained.
+
+The project scenes are `MainMenu`, `MainLevel` and `GameOver` in `Assets/Scenes/`; the game code is in `Assets/Scripts/`. Open the folder with Unity to run it (not verified on a fresh clone; the repository uses Git LFS).
+
+External assets are listed in `CREDITS.txt`; they keep their own terms, and no license is granted for this repository.
+
+## Design report
+
+The report written during development, kept as it was. It describes the plan and the state at the time, not necessarily the final game.
+
+<details>
+<summary>Read the original report</summary>
+
 **Game Report**
 
 Artificial Intelligence for Games
@@ -297,3 +312,5 @@ one that links the move vector to the animations.
 
 \-Some chapter or the Programming AI by example.  
 (<https://github.com/wangchen/Programming-Game-AI-by-Example-src/tree/master/Buckland_Chapter3-Steering%20Behaviors>)
+
+</details>
